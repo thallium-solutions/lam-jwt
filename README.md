@@ -23,7 +23,7 @@ underlying JWT and cryptographic operations.
 
 ## Requirements
 
-- `lamc` 1.18.0 or newer including the 2.x series (`>=1.18, <5`).
+- `lamc` 5.0 or newer (`>=5.0, <6`).
 - A Go toolchain available to `lamc` for the pinned
   `github.com/golang-jwt/jwt/v5 v5.3.1` dependency.
 
@@ -44,7 +44,7 @@ lamc install /path/to/lam-jwt
 Install the published registry release:
 
 ```bash
-lamc install https://github.com/thallium-solutions/lam-jwt.git@3.1.4
+lamc install https://github.com/thallium-solutions/lam-jwt.git@3.2.0
 ```
 
 All installation forms use the package name declared in `lamlib.toml`, so the
@@ -195,7 +195,7 @@ python3 tests/run_lamjwt_tests.py --verbose
 lamc fmt .
 ```
 
-The test runner requires `lamc >= 1.18.0`, stages this checkout as
+The test runner requires `lamc >= 5.0.0`, stages this checkout as
 `extlibs/@lam/jwt` in an isolated temporary tree, compiles every `tests/test_*.lam`
 program without compiler caches, and checks its exact output.
 
